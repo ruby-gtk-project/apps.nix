@@ -8,11 +8,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1794229258,
-        "narHash": "sha256-fCRNnqGGREgX3rRpTx1KsLH/egq20ZHlG74j2hfd1LA=",
+        "lastModified": 1796053529,
+        "narHash": "sha256-HmIMOP2po7HVsFbGw5Nv8Bt8PDkBI/2bqxLF8A7sqUQ=",
         "ref": "ruby",
-        "rev": "9d79cb59befc7969fa24549acaf04458ccd4dfc2",
-        "revCount": 34,
+        "rev": "18ea7a4380ca3e244b286119e122e71b7e857424",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Amberol-rb.git"
       },
@@ -30,11 +30,11 @@
         "utils": "utils_2"
       },
       "locked": {
-        "lastModified": 1794229285,
-        "narHash": "sha256-hbwA0dXNqwqbI4heua/cQYkJ1nfFrcWxdUOZT2IyLwU=",
+        "lastModified": 1796053556,
+        "narHash": "sha256-EQiXeMkBaKKKKAsUdZCAwtDUDVmp8ybCg66OXyUE+Mw=",
         "ref": "ruby",
-        "rev": "a22bbe8513cefdab7b8d6e6b23f8e13f35ae8bde",
-        "revCount": 32,
+        "rev": "8227dd1b359be719f5278146d0baccc6a7bb0122",
+        "revCount": 33,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Apostrophe-rb.git"
       },
@@ -52,11 +52,11 @@
         "utils": "utils_3"
       },
       "locked": {
-        "lastModified": 1794229338,
-        "narHash": "sha256-p70/4h5mQgl1JHlLy/ldVq0MGxRCxGebu1PVA9hAIFY=",
+        "lastModified": 1796053608,
+        "narHash": "sha256-Hp3Tc2aS8flW0tObEmrJosPCnx5EIP0SN/UTkBQIVDM=",
         "ref": "ruby",
-        "rev": "06fc5159731197e02299e245fa1b16ab3f26f2b7",
-        "revCount": 28,
+        "rev": "2e8ec80ba3b4a39410bf52c99b05eb94ce651dde",
+        "revCount": 29,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/AudioSharing-rb.git"
       },
@@ -74,11 +74,11 @@
         "utils": "utils_4"
       },
       "locked": {
-        "lastModified": 1794833696,
-        "narHash": "sha256-kuNzbHB+PXHNfVwralU+5Cc0CkhaglxXvS0ePrs93AY=",
+        "lastModified": 1796053582,
+        "narHash": "sha256-nIO0qZLVRz/9kV/cUd08gYOWUXUm8z0ZcPsFksAQ5es=",
         "ref": "ruby",
-        "rev": "a63a44f29a1225c3e8bfea53a7d0be5b6b8e997e",
-        "revCount": 33,
+        "rev": "dec0cf49b8349e94bb7507c6007b5d3d7d459367",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Authenticator-rb.git"
       },
@@ -96,11 +96,11 @@
         "utils": "utils_5"
       },
       "locked": {
-        "lastModified": 1794833749,
-        "narHash": "sha256-4vMZGXXROqWW3kr6YPZs9BxxXnvm6v69dovm4k/xOkQ=",
+        "lastModified": 1796053633,
+        "narHash": "sha256-+NEGVPxTgJiKTDYxpuRrLnuLYPqTXsQS2dZEZhH8i3I=",
         "ref": "ruby",
-        "rev": "f15b8ceb6e107d30477e2e33cf88b3bac142382e",
-        "revCount": 34,
+        "rev": "03a6b3ba06e24ee6246edcc12495fa81e86f14a1",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/baobab-rb.git"
       },
@@ -118,11 +118,11 @@
         "utils": "utils_6"
       },
       "locked": {
-        "lastModified": 1794229389,
-        "narHash": "sha256-UcmM/2U6K9L8hNmBcEyekSbgAEeE5SbmfDZFYhtqq8U=",
+        "lastModified": 1796053659,
+        "narHash": "sha256-2UM2q15OiT3GsPhxICQdMtWga0LopU59pLFS7MQ8uv8=",
         "ref": "ruby",
-        "rev": "d26fc551ed96a57b33d1337f16d2bac5d2d1315e",
-        "revCount": 33,
+        "rev": "be75cb8fb0f08a6dcdd6d66b2180fbcdccba16ff",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/bazaar-rb.git"
       },
@@ -140,11 +140,11 @@
         "utils": "utils_7"
       },
       "locked": {
-        "lastModified": 1794229414,
-        "narHash": "sha256-4DZa9IF2xHOiMU/KAeljZLeoKnLBrPpIWlMQgq/W+Ek=",
+        "lastModified": 1796053685,
+        "narHash": "sha256-vTR9Vsh3tZQOhK6DUddGf4WhypoDJHXYCI2KQx0mOAU=",
         "ref": "ruby",
-        "rev": "18f93cf6d46df3cd200b1ae24e81fd86bc0310d8",
-        "revCount": 38,
+        "rev": "ad42c68c67736a9daf8c663a04a5afd35802d175",
+        "revCount": 39,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Biblioteca-rb.git"
       },
@@ -162,11 +162,11 @@
         "utils": "utils_8"
       },
       "locked": {
-        "lastModified": 1794229438,
-        "narHash": "sha256-VUO92Gpd9CmvmXa6E8LxCoMZlJRVX/C1ECmBrISm+Pc=",
+        "lastModified": 1796053708,
+        "narHash": "sha256-8XHHr9wN5lh/TZWeF/2oDCoqfy2y1gLd1hvc4hj6ckQ=",
         "ref": "ruby",
-        "rev": "4ed40c1b72987eaf8b9dad90d506e6c1acd32fa1",
-        "revCount": 35,
+        "rev": "5010a936c4e02186a3e46cf016eb1c0983308eeb",
+        "revCount": 36,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/binary-rb.git"
       },
@@ -184,11 +184,11 @@
         "utils": "utils_9"
       },
       "locked": {
-        "lastModified": 1795445773,
-        "narHash": "sha256-8L097zp/LeHEh6OuO5So/6zy/KEw8LQIlwrtyOlSGqU=",
+        "lastModified": 1796053736,
+        "narHash": "sha256-Ms1/wXcMudwZd/qSGF76dA19nabUBVA8eBd2aRafC/A=",
         "ref": "ruby",
-        "rev": "28eea7f317747dd725625ca787545da0e433d830",
-        "revCount": 38,
+        "rev": "1ba679d47df20a1afc2e566864aab9197f4ee12c",
+        "revCount": 39,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/blanket-rb.git"
       },
@@ -206,11 +206,11 @@
         "utils": "utils_10"
       },
       "locked": {
-        "lastModified": 1794229490,
-        "narHash": "sha256-3T5bySmOgpR4LAiFnNWmL66/1hEuM9MDGtJtoEdRUnI=",
+        "lastModified": 1796053761,
+        "narHash": "sha256-GSHAFhDoJ63cpXaMtrJa2TJ2ALJT6vudyMn7PhsU6jE=",
         "ref": "ruby",
-        "rev": "5a4e242dc4d033cabf143416d3c97eeb9b7903d1",
-        "revCount": 29,
+        "rev": "e952e3ffad5f8744afdaec3e9a1fa65857790c70",
+        "revCount": 30,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Boatswain-rb.git"
       },
@@ -228,11 +228,11 @@
         "utils": "utils_11"
       },
       "locked": {
-        "lastModified": 1794229516,
-        "narHash": "sha256-7V6vQeN/nx7pglti6cyxKOqbTE+ynss7zEBoDlWPKv4=",
+        "lastModified": 1796053787,
+        "narHash": "sha256-CXziD6xPOfTm7G5vCr7VQhviwS+WWuSU7MncJVXNn1w=",
         "ref": "ruby",
-        "rev": "c42bd2de7adc53af998e820cc5d6dd152f505647",
-        "revCount": 39,
+        "rev": "c13587407289d10c72116c56d6c25a70e90b1a62",
+        "revCount": 40,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Bobby-rb.git"
       },
@@ -250,11 +250,11 @@
         "utils": "utils_12"
       },
       "locked": {
-        "lastModified": 1794229531,
-        "narHash": "sha256-+kMTc8fxZFQhayjDA1s8OKXVRBcHqIEJFl44K9Qhvfo=",
+        "lastModified": 1796053803,
+        "narHash": "sha256-COMiJIzJ1di6IbgtkDMRHUIu6px4DpqzkYMgVkCW0ZM=",
         "ref": "ruby",
-        "rev": "ac5efdbc82cdecdcdae9caa7de5800aad64783a2",
-        "revCount": 36,
+        "rev": "ba0a80e948533c58bd8d6304c485af83cd142b5e",
+        "revCount": 37,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/bustle-rb.git"
       },
@@ -272,11 +272,11 @@
         "utils": "utils_13"
       },
       "locked": {
-        "lastModified": 1794229556,
-        "narHash": "sha256-+Znp9lOIDTxVGk7NMchoTTMGi8eGtVO0xa4ei0y4CJc=",
+        "lastModified": 1796053829,
+        "narHash": "sha256-BQffOwCJ4ToBbAK3/33uqR/bHTxcz6tFtYi6+Jhu6vM=",
         "ref": "ruby",
-        "rev": "35ec856886bb617234ed7fd8735816cb274a56c6",
-        "revCount": 34,
+        "rev": "b16c5b10ce4c92aba26cf37f978376da65eb543d",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/cartridges-rb.git"
       },
@@ -294,11 +294,11 @@
         "utils": "utils_14"
       },
       "locked": {
-        "lastModified": 1794833963,
-        "narHash": "sha256-83PSizcuLmokIjWGx3v/1vIK764uw0PhDiqzMmcOm0Y=",
+        "lastModified": 1796053855,
+        "narHash": "sha256-zW2gkhX2HLzpJT120UEkCWXRsJa3CL7dygFQrkAM7cs=",
         "ref": "ruby",
-        "rev": "8c03fba0beed2786cdb37647adcde8dc6fcd9d89",
-        "revCount": 37,
+        "rev": "8c15b17fc1af61cbe4cf8e80132fe5389a5ba4f7",
+        "revCount": 38,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Chess-Clock-rb.git"
       },
@@ -316,11 +316,11 @@
         "utils": "utils_15"
       },
       "locked": {
-        "lastModified": 1794229609,
-        "narHash": "sha256-4S+u/CjhwOnu702YLgJ4+aFVALTAMTHov8hfo2o4US4=",
+        "lastModified": 1796053881,
+        "narHash": "sha256-Kf3fFmyZsdHavu+fNnPBmCatfn4Ibd29DZI4x/S30cA=",
         "ref": "ruby",
-        "rev": "0ddab112622cdbbc4a6d629900d296ba963543a4",
-        "revCount": 30,
+        "rev": "16b55658cd649384070daeccf8a9b88821ec21c3",
+        "revCount": 31,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Citations-rb.git"
       },
@@ -338,11 +338,11 @@
         "utils": "utils_16"
       },
       "locked": {
-        "lastModified": 1795445929,
-        "narHash": "sha256-uWQ83pkPr2ZqZq8Mz8tttEcUYrU5Nmsakj4SelxqYa0=",
+        "lastModified": 1796053906,
+        "narHash": "sha256-L8E0m4pUYiB+wWloOHNKEh7swDVZ0rwctB/FbhNmB94=",
         "ref": "ruby",
-        "rev": "bbb7cef931fb9799900d6f6358901fd4d3ac1834",
-        "revCount": 34,
+        "rev": "6a88dc8ce392eb3a128f63ae81e889086545cbf5",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/clairvoyant-rb.git"
       },
@@ -360,11 +360,11 @@
         "utils": "utils_17"
       },
       "locked": {
-        "lastModified": 1795445954,
-        "narHash": "sha256-7LIjWKypDLAPLcxpg2mR4OkYyBcZXE0QkjZ/nNlB44A=",
+        "lastModified": 1796053932,
+        "narHash": "sha256-9Ic69hYiC4Vwc523gOQusb1DM6A3uxG9FWuw9EG7MLE=",
         "ref": "ruby",
-        "rev": "a02801b2992b9f7adc67615b56c11e84f44d7384",
-        "revCount": 30,
+        "rev": "479efb4ece14d7976449820d4b89985e60941af8",
+        "revCount": 31,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Collision-rb.git"
       },
@@ -382,11 +382,11 @@
         "utils": "utils_18"
       },
       "locked": {
-        "lastModified": 1794229684,
-        "narHash": "sha256-0uYdc4HNc0vLIho/kyTrBfTlLxljnK4bltTIjZmdFas=",
+        "lastModified": 1796053955,
+        "narHash": "sha256-RhOAbaiZ8RyfKgxYhKT1/Zoj4wnmVmaLtJ0dVvcdPVw=",
         "ref": "ruby",
-        "rev": "77f4cb9cb7762e6bbc2c814b6874ed715f027788",
-        "revCount": 29,
+        "rev": "3e545a71a905a1377a4bdd845e98252905650b52",
+        "revCount": 30,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Commit-rb.git"
       },
@@ -404,11 +404,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794229708,
-        "narHash": "sha256-zTABcQcnjRaEctPwhjIlwFfR6JD1QO65uz8ytOuyFiY=",
+        "lastModified": 1796053979,
+        "narHash": "sha256-wT2jCyp3naSb8GSiCSPhn2p4VCF2ZgbaEzcWMcVJIfg=",
         "ref": "ruby",
-        "rev": "e2560323f6b894dc1a45ea27a3f60edec03c82c2",
-        "revCount": 49,
+        "rev": "4934f2fea47cb81ab1b85163b9b1647965463208",
+        "revCount": 50,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/console-rb.git"
       },
@@ -426,11 +426,11 @@
         "utils": "utils_19"
       },
       "locked": {
-        "lastModified": 1794229733,
-        "narHash": "sha256-JycJ5qiQfcD5hz1jdBN8/46hYYU1wZXlOxJkbWM/Q/U=",
+        "lastModified": 1796054004,
+        "narHash": "sha256-4qXxCJO8WPE1GoQZ9LEWngH4D6WnjuZK1Na7dcGtttA=",
         "ref": "ruby",
-        "rev": "f1f08133ea4bae736fe3beb33cce811dd7fbfd32",
-        "revCount": 30,
+        "rev": "80f7d24f706c6c7feb426f34490928228af4a574",
+        "revCount": 31,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Constrict-rb.git"
       },
@@ -448,11 +448,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794834144,
-        "narHash": "sha256-ET18Y1Q0gbI1F6L0pDUaKB/lVIuOlTDDhY6geawfNnM=",
+        "lastModified": 1796054028,
+        "narHash": "sha256-XenClUmhVhjp+c5PbvS/YwRcYQJIwSfhwVCuClHAk3g=",
         "ref": "ruby",
-        "rev": "e8556839c88fcb4b08e8f669c29a12bf9de1acd8",
-        "revCount": 34,
+        "rev": "89fa51d84465253b2ff5c2feba5158b2bfb90511",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Curtail-rb.git"
       },
@@ -470,11 +470,11 @@
         "utils": "utils_20"
       },
       "locked": {
-        "lastModified": 1794229781,
-        "narHash": "sha256-FJ7X2I/MuoR2vPP1+ft9YjBXpEFQYE8THxli5kGrSKA=",
+        "lastModified": 1796054054,
+        "narHash": "sha256-RmZMYezBm+Er31AANm69V9aCuptJznK4Bk4Wk3x3v/s=",
         "ref": "ruby",
-        "rev": "5bff5c2803a945ba0e33b0b82195feac5868629a",
-        "revCount": 29,
+        "rev": "2ddbe47291fe87e4e655dae900118a145018f199",
+        "revCount": 30,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/decibels-rb.git"
       },
@@ -492,11 +492,11 @@
         "utils": "utils_21"
       },
       "locked": {
-        "lastModified": 1794229807,
-        "narHash": "sha256-fPssMJXXVooAOHuhh0V56Wvv2cGwyUaOSm1lG+SRpBs=",
+        "lastModified": 1796054079,
+        "narHash": "sha256-v1Hi6fLaNubeN3qzsu9IYkJGokV6ktkAqgO8JSjDkZI=",
         "ref": "ruby",
-        "rev": "d3bfbf0bf16aa06e0db9a64d27b9cf0bcbea2e9c",
-        "revCount": 31,
+        "rev": "4a4052738ad79f8cded07f7d5c7876750e476351",
+        "revCount": 32,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/dialect-rb.git"
       },
@@ -514,11 +514,11 @@
         "utils": "utils_22"
       },
       "locked": {
-        "lastModified": 1794229833,
-        "narHash": "sha256-S8wrE1DTDmzJubh27aQSy4BBfV+qItpw1vKBAarJsmk=",
+        "lastModified": 1796054105,
+        "narHash": "sha256-TKR7RUae/tcLdUKbpGbBL8nuzSzPPJdUd9QSIXRK5UE=",
         "ref": "ruby",
-        "rev": "398996178d31fae9c70e6eac300e56d6cb1ffcb0",
-        "revCount": 31,
+        "rev": "47bda526d206c148ebd480e19c8c05cf6a925b0e",
+        "revCount": 32,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/drum-machine-rb.git"
       },
@@ -536,11 +536,11 @@
         "utils": "utils_23"
       },
       "locked": {
-        "lastModified": 1794229858,
-        "narHash": "sha256-FkjJNGo7Ku15iCqy2zmpvv6JjC1CrVmxtfeguDfRtB8=",
+        "lastModified": 1796054131,
+        "narHash": "sha256-cxgpyGwqCQd8aznT1JRhvD0ch4/mPREOmdmx5wXHZgw=",
         "ref": "ruby",
-        "rev": "f1b8f0bd9545465eba9c8fdf415da9aba5d84b57",
-        "revCount": 30,
+        "rev": "9d90f78973e071299ed76e7e4ccc6d5c8006ab27",
+        "revCount": 31,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/eartag-rb.git"
       },
@@ -558,11 +558,11 @@
         "utils": "utils_24"
       },
       "locked": {
-        "lastModified": 1794229883,
-        "narHash": "sha256-Nq2he1Eu7VibuTdU276orWFPKVmPDf4+OaW01Eqa8+w=",
+        "lastModified": 1796054156,
+        "narHash": "sha256-3IDw1gAJxykB63LmizoPAfqeY5GVv1ufz0Dk0Lyi6cQ=",
         "ref": "ruby",
-        "rev": "8a9d66a3a3a1294c95a675f512dd59d99a990714",
-        "revCount": 31,
+        "rev": "3baa22999378080d062c1c28ab340c9468ccbb06",
+        "revCount": 32,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/epiphany-rb.git"
       },
@@ -580,11 +580,11 @@
         "utils": "utils_25"
       },
       "locked": {
-        "lastModified": 1794834300,
-        "narHash": "sha256-2ny2awJ2ElUOvajDmtznOlu1aEa7+z0pm4rJ7e4CwM0=",
+        "lastModified": 1796054182,
+        "narHash": "sha256-exGjST4SnlrRtxyfEBDSh0x2alW6xfD3EikrJIgOXmU=",
         "ref": "ruby",
-        "rev": "34548681ff37b14435a4778172335b4cd5df3a45",
-        "revCount": 38,
+        "rev": "d7a13b3089d19492cec1bc1813a4e7861ab7ba43",
+        "revCount": 39,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Errands-rb.git"
       },
@@ -602,11 +602,11 @@
         "utils": "utils_26"
       },
       "locked": {
-        "lastModified": 1794231469,
-        "narHash": "sha256-yR9VjWVafJ29xxxeN6zDHEJZ03XktrHH2weKfBEZNgc=",
+        "lastModified": 1796055788,
+        "narHash": "sha256-im3vkyAtLNtwhLPmQGJg+EPQCdHvKvmZDM53Ul6w9Wo=",
         "ref": "ruby",
-        "rev": "4411bc5705b9133e80ddb8c55ca8a7bac937ab97",
-        "revCount": 33,
+        "rev": "33f770d13bf869929630d73acbd11b8f93522f59",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Extension-Manager-rb.git"
       },
@@ -624,11 +624,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794229934,
-        "narHash": "sha256-wcc868YYXPnlHy4nHq4TU3jWn3m0+VpsV1OfnW9NuwY=",
+        "lastModified": 1796054207,
+        "narHash": "sha256-sFRrbdv2w1Fg9khMU/y1ShZvc5+B6eX0jNdqGSBGGfo=",
         "ref": "ruby",
-        "rev": "fceaf59e50429f1523209114c72a1e980c4188c3",
-        "revCount": 30,
+        "rev": "1f73d0d5abaaaa2d19dc23fc4235394c9c240130",
+        "revCount": 31,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/eyedropper-rb.git"
       },
@@ -772,11 +772,11 @@
         "utils": "utils_27"
       },
       "locked": {
-        "lastModified": 1794229960,
-        "narHash": "sha256-+mH+2yNw/s/vjlBXVityGo4Y/6mCofQXAe7MpnyMI4A=",
+        "lastModified": 1796054233,
+        "narHash": "sha256-QU0tFcWfwmnjD6U46TubUfr7NEyrm2R4hHaLj9LdNNU=",
         "ref": "ruby",
-        "rev": "b3a9e4c1f02d6c687166455f1049540325b91001",
-        "revCount": 32,
+        "rev": "943f36cf541f7b1b295ae35d3babcbfe6b53492c",
+        "revCount": 33,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/forge-sparks-rb.git"
       },
@@ -794,11 +794,11 @@
         "utils": "utils_28"
       },
       "locked": {
-        "lastModified": 1794229987,
-        "narHash": "sha256-d4mXTzvdjE+6o868yurOZvPB5O6I9lcdAeG1RzCpzRg=",
+        "lastModified": 1796054260,
+        "narHash": "sha256-7beEyrrgrhd8Z8jv8ixJQqki1ILC8yxdmBpR+Tzf/aA=",
         "ref": "ruby",
-        "rev": "65716df74f814b1b82b6c25f5c054b0e9e1a2134",
-        "revCount": 29,
+        "rev": "961e15c5cff96026a8e8145759c95740633330cc",
+        "revCount": 30,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/fretboard-rb.git"
       },
@@ -815,11 +815,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794230011,
-        "narHash": "sha256-V9/1s+RLTg7u+AnupyeozcP+4mByRz3gydPI8T2DfP4=",
+        "lastModified": 1796054284,
+        "narHash": "sha256-h9dlrElnIIrBelm2d7Fb96ixaSdRzX0u22ibZ1/y89A=",
         "ref": "ruby",
-        "rev": "4a10d119730adff46cb258d37869a9be99c4aef5",
-        "revCount": 19,
+        "rev": "66854d6d5b41641238ba289971c13258daf25ed6",
+        "revCount": 20,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/frogr-rb.git"
       },
@@ -837,11 +837,11 @@
         "utils": "utils_29"
       },
       "locked": {
-        "lastModified": 1794230036,
-        "narHash": "sha256-MlquMJEKzxYXRfL2I+wkc3yk00E9timET+xqmFcX4BI=",
+        "lastModified": 1796054309,
+        "narHash": "sha256-lXd5szpN+8JUjdwDP2+5mvN6HShNKmYD5gDy8wGGjKk=",
         "ref": "ruby",
-        "rev": "392e5708a80cf79bc05e93ae648696822d45a012",
-        "revCount": 31,
+        "rev": "101208e962bec2e60fc99e768998197667a8ffc6",
+        "revCount": 32,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gaphor-rb.git"
       },
@@ -859,11 +859,11 @@
         "utils": "utils_30"
       },
       "locked": {
-        "lastModified": 1794230064,
-        "narHash": "sha256-QilXtTWqbPL+VwiMTftfQgviYopSSE31ujS4RInHezI=",
+        "lastModified": 1796054338,
+        "narHash": "sha256-KCclPK8HmX06DISNCcdIQkOyAYQwhq+GvAAyEm+zxdw=",
         "ref": "ruby",
-        "rev": "e247f8728f8db213d5effa645f640985316cbf18",
-        "revCount": 36,
+        "rev": "b883475b4d2d007aebf7dfcdd9efa447f5b60948",
+        "revCount": 37,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-calculator-rb.git"
       },
@@ -881,11 +881,11 @@
         "utils": "utils_31"
       },
       "locked": {
-        "lastModified": 1794230091,
-        "narHash": "sha256-b8zEmLMcUbqOwBhiMxWl/3a5Yqr47/3nRDDstgxMf0I=",
+        "lastModified": 1796054364,
+        "narHash": "sha256-nSrZgoacCo1OipDj6QcTnm8yIl+UBfdWkVq0Gy8wPyQ=",
         "ref": "ruby",
-        "rev": "00bd8f36808e6ec7bdca1a1a75cdfb5e062f5aa9",
-        "revCount": 33,
+        "rev": "16dd4e739640b98348a473da5966d458d4c647a7",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-calendar-rb.git"
       },
@@ -903,11 +903,11 @@
         "utils": "utils_32"
       },
       "locked": {
-        "lastModified": 1794230116,
-        "narHash": "sha256-tGkMezbJcqsCRkRqUw+/h5ug4AIlF3se0RLWzAgixaE=",
+        "lastModified": 1796054391,
+        "narHash": "sha256-LOGYeiU23St6scaoCiRDOuIoZ5OReeLq/e4/6Iz3f9E=",
         "ref": "ruby",
-        "rev": "59b896f43677c996ab52469a7c0fd57b454688f7",
-        "revCount": 31,
+        "rev": "03a092706d4d2b71d7e03f09ba076728e8dc2d58",
+        "revCount": 32,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-characters-rb.git"
       },
@@ -925,11 +925,11 @@
         "utils": "utils_33"
       },
       "locked": {
-        "lastModified": 1794230143,
-        "narHash": "sha256-hlMgTnbwUlNxfdoFmm7LxwWLrn4JkzD19Pj/ya3CkLw=",
+        "lastModified": 1796054418,
+        "narHash": "sha256-e5nO2phQ1ncahN1kjU0mD0NtiBldozenEEqJ9DSwLio=",
         "ref": "ruby",
-        "rev": "a0b7c780c947b80e408da3abe22b40d3ad9dc28c",
-        "revCount": 34,
+        "rev": "096c66f9288aace86c3ae1d1e4f3aa0d32c756d9",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-clocks-rb.git"
       },
@@ -947,11 +947,11 @@
         "utils": "utils_34"
       },
       "locked": {
-        "lastModified": 1795446418,
-        "narHash": "sha256-aePRg48O7SFy7gVeQ6PF7F6WOzoQfUqcNtqj/uPRJUQ=",
+        "lastModified": 1796054444,
+        "narHash": "sha256-IV3jDs9FuyeAQxQYP4fBtNbgv8L6oFGNyitRGd1lHyc=",
         "ref": "ruby",
-        "rev": "775e46ee8ee9080ab738e2737cd0b6143182b577",
-        "revCount": 27,
+        "rev": "349136d03c568c8532578b5869349ddcf61c2fa6",
+        "revCount": 28,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-connections-rb.git"
       },
@@ -969,11 +969,11 @@
         "utils": "utils_35"
       },
       "locked": {
-        "lastModified": 1794230192,
-        "narHash": "sha256-LEkC+hg+eOMs6xE5QPE9Gs3MbnTTu+CxxDdc4mN3u1U=",
+        "lastModified": 1796054467,
+        "narHash": "sha256-nZfBPNNYbMcHOvoi0oR6IwcKbDF+UNZF3plNkNOZlFo=",
         "ref": "ruby",
-        "rev": "cbda347c2cc9c53b77be8b42cbed9ca47491e1ef",
-        "revCount": 40,
+        "rev": "485d736cf4d56f1f11a2046f42d3929293c36a91",
+        "revCount": 41,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-contacts-rb.git"
       },
@@ -991,11 +991,11 @@
         "utils": "utils_36"
       },
       "locked": {
-        "lastModified": 1795446465,
-        "narHash": "sha256-GKnxoLS9Q9wZmry955FHclS0rbIx9J+uFvHDoxIcLeU=",
+        "lastModified": 1796054493,
+        "narHash": "sha256-3zWy9sM5Uejd44FCLdM/JBKhuQjYmq7VDryUYVsZ/70=",
         "ref": "ruby",
-        "rev": "0694ab00c83a4c1b898edb76bae85c842a72952c",
-        "revCount": 33,
+        "rev": "ff7b1a1908b27019e563cbb0f4aa9443a5f1c6af",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-control-center-rb.git"
       },
@@ -1013,11 +1013,11 @@
         "utils": "utils_37"
       },
       "locked": {
-        "lastModified": 1794230244,
-        "narHash": "sha256-NtkurLUun+AjtpKEOBk+ZPE3FKzI5ud+Ou318a2TM6c=",
+        "lastModified": 1796054519,
+        "narHash": "sha256-P4UKgfhFvgyazl126wgZlKmqFIk7vfZDpomGUNAIwzo=",
         "ref": "ruby",
-        "rev": "e082d16c6b9c7ff74507d5612b8a4d0fbe6138ac",
-        "revCount": 33,
+        "rev": "19ca224eedbd325286443f90e6bcc783a77e3c5f",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-disk-utility-rb.git"
       },
@@ -1035,11 +1035,11 @@
         "utils": "utils_38"
       },
       "locked": {
-        "lastModified": 1794230270,
-        "narHash": "sha256-GNYPL5PexylBjeTobAxnUN7QJYoBgHZAaku1Iban9hQ=",
+        "lastModified": 1796054546,
+        "narHash": "sha256-fuO0SxQtEdZH1ZiXZ5FQif2gGqcgn7y1DmhZP04vWnM=",
         "ref": "ruby",
-        "rev": "10c36e2456d377767c744fdf8afc3f58452a8611",
-        "revCount": 31,
+        "rev": "4b853d3e4da5ea06172e825c7975dfd853a284ed",
+        "revCount": 32,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-font-viewer-rb.git"
       },
@@ -1057,11 +1057,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794230296,
-        "narHash": "sha256-yPChPzuHmVgswpe7i1pBoN0Q/uohDF625Y6r3dQFJXQ=",
+        "lastModified": 1796054573,
+        "narHash": "sha256-Zs3tf1YtpnJKGcYpCCqM7nK3aMouY+1AcZjHbMiNtZQ=",
         "ref": "ruby",
-        "rev": "c459496a269357f85870e66d63d8389fb57b6168",
-        "revCount": 32,
+        "rev": "d2f3f042f20827c127f599f7da44420093cff84c",
+        "revCount": 33,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-logs-rb.git"
       },
@@ -1079,11 +1079,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794230320,
-        "narHash": "sha256-k028nixZ3iqJiXCqjm1uQiI5iQ5p6Tulvbjwsp60KUI=",
+        "lastModified": 1796054598,
+        "narHash": "sha256-bHhNzK9HjGlSs1IpqP28V7K7s3fU+0Xr5D5Yfl3e8KU=",
         "ref": "ruby",
-        "rev": "ec37996374d92042919c2c93e702ef310f3943f9",
-        "revCount": 28,
+        "rev": "45599728640d082cf4a74af2cbe126344fd2b760",
+        "revCount": 29,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-mahjongg-rb.git"
       },
@@ -1101,11 +1101,11 @@
         "utils": "utils_39"
       },
       "locked": {
-        "lastModified": 1794230346,
-        "narHash": "sha256-+2Pq2VxHgUjfpnu1kAmuAA7vIkael20Zb/cL/FVilBI=",
+        "lastModified": 1796054624,
+        "narHash": "sha256-gCqSa74iicWU5Xkt5BfciTNpIma9tYQK+2CLf8et8pY=",
         "ref": "ruby",
-        "rev": "7ce578b13429d9a579e4063b81f844571cb54512",
-        "revCount": 31,
+        "rev": "125e08f0138207317c4e44a31416fb7ef932dd48",
+        "revCount": 32,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-maps-rb.git"
       },
@@ -1123,11 +1123,11 @@
         "utils": "utils_40"
       },
       "locked": {
-        "lastModified": 1795446599,
-        "narHash": "sha256-SF/Sd+YfnfUJOfIEz1ShcGKENBeaSehg3Wy8RqDlKXw=",
+        "lastModified": 1796054641,
+        "narHash": "sha256-+nVFA4mgI7C86McFnCRhGHPWCLAyBGAneszQvtaC/r4=",
         "ref": "ruby",
-        "rev": "737002ec3ec0175a768f4136f401c58c51092028",
-        "revCount": 37,
+        "rev": "02e5650cce210a34b111e0cbf886b6e8d4628e96",
+        "revCount": 38,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-music-rb.git"
       },
@@ -1145,11 +1145,11 @@
         "utils": "utils_41"
       },
       "locked": {
-        "lastModified": 1794230389,
-        "narHash": "sha256-1XG94rBfJoSkKGm0fnbFvRMueQ1b6TCgiwLm4rvxC4E=",
+        "lastModified": 1796054667,
+        "narHash": "sha256-edIfor0RP3XYngZ0AUe0xaz8/xKgXnTSCgN2E1YO3G4=",
         "ref": "ruby",
-        "rev": "1c164300ecc3550514851c85b4de08ac784da44f",
-        "revCount": 33,
+        "rev": "4819431b7f9d24382e9210b5f8e82a6b7ba8e286",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-podcasts-rb.git"
       },
@@ -1167,11 +1167,11 @@
         "utils": "utils_42"
       },
       "locked": {
-        "lastModified": 1794230415,
-        "narHash": "sha256-aD/ARcl/bDGdyg5WZWIZdGn19YSBNlV8d6uG4sKKEao=",
+        "lastModified": 1796054693,
+        "narHash": "sha256-6+81f+jT207vH7RFYVBJbOq639paXmbDz2iGI2X0mgk=",
         "ref": "ruby",
-        "rev": "5ac082e251835684e35b7b71c0a32ffeca9856aa",
-        "revCount": 30,
+        "rev": "d94bae71b9e56361ae4cbfb370de9777a075dc20",
+        "revCount": 31,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-software-rb.git"
       },
@@ -1189,11 +1189,11 @@
         "utils": "utils_43"
       },
       "locked": {
-        "lastModified": 1794230440,
-        "narHash": "sha256-O4NwcRN6VBOfRgQUSuEGUe0idZDqm5XlMOcfrgaNwiM=",
+        "lastModified": 1796054720,
+        "narHash": "sha256-cuxh5GS/wCD064q5zFczvBUGRJIef2Z/lx0Jw8G1MBc=",
         "ref": "ruby",
-        "rev": "cc98eac58a6af6123be49dee4470f1b8485eb75b",
-        "revCount": 32,
+        "rev": "4257a225b3659a638e43a96ec4e9033dfb1de9c1",
+        "revCount": 33,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-system-monitor-rb.git"
       },
@@ -1211,11 +1211,11 @@
         "utils": "utils_44"
       },
       "locked": {
-        "lastModified": 1794230466,
-        "narHash": "sha256-9scgY6W2qhP3rfRjpl1KegxBqUAtYY9tZamMZDonfYA=",
+        "lastModified": 1796054748,
+        "narHash": "sha256-18jrgL3tZbEWenF0MGk2M7yB2Fc7kC/gQH0leHNLJ/o=",
         "ref": "ruby",
-        "rev": "8214233e5839433711ba30b3f6847f38ec3d2853",
-        "revCount": 34,
+        "rev": "b55b7e8f189757f2d872594ccb7679a7581133aa",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-text-editor-rb.git"
       },
@@ -1233,11 +1233,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794230489,
-        "narHash": "sha256-TkrPJgOio/6rktnHVx7705ku6OrTK5tqisZ3gqgy7iM=",
+        "lastModified": 1796054772,
+        "narHash": "sha256-bPBosgqkvMpNNzg2o5R+qai5FXx/HoyottXzDqLiGLI=",
         "ref": "ruby",
-        "rev": "b6c15afe241647e60f9769821da297e7f96800f8",
-        "revCount": 29,
+        "rev": "a3d81bc90e10264174b0916d2f6a49bc2f36708d",
+        "revCount": 30,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-tour-rb.git"
       },
@@ -1255,11 +1255,11 @@
         "utils": "utils_45"
       },
       "locked": {
-        "lastModified": 1794230515,
-        "narHash": "sha256-i1g7KgdfywbVyPk+b1b1Ii2ptgeMneGGAXHfeG5dvDM=",
+        "lastModified": 1796054801,
+        "narHash": "sha256-BibQsqGfV7V9eMs6Op+XU5HOoCaKpJU3/XFX2LD0dT4=",
         "ref": "ruby",
-        "rev": "c8c665cde123a0948b2f2c9047270b3cac19489a",
-        "revCount": 33,
+        "rev": "c396e40139c938869f21f37baf220e7c516f8147",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gnome-weather-rb.git"
       },
@@ -1277,11 +1277,11 @@
         "utils": "utils_46"
       },
       "locked": {
-        "lastModified": 1794230540,
-        "narHash": "sha256-9UmaRNHbupL6GOOm8X/NUJUgdZFKY92Ze7FgjQKFhhg=",
+        "lastModified": 1796054829,
+        "narHash": "sha256-p/8zX7KJmgyHXVBk/YtdPVAIuaxsY0isEpNTJBEGzYg=",
         "ref": "ruby",
-        "rev": "9b8060973434c8bfd454b2db54d22d1cfd94fe2c",
-        "revCount": 36,
+        "rev": "bce7c3a903b8c86ae5e84db82523a69309829fa3",
+        "revCount": 37,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Gradia-rb.git"
       },
@@ -1299,11 +1299,11 @@
         "utils": "utils_47"
       },
       "locked": {
-        "lastModified": 1794230566,
-        "narHash": "sha256-iZ+XTaHRLRnfaq0pYWy6HsD7MIjZi4WsS+C+9NiSQyI=",
+        "lastModified": 1796054855,
+        "narHash": "sha256-jOURe20LlayTPb2mel1TjRMCmWCQvqiv6xow7yptyC0=",
         "ref": "ruby",
-        "rev": "9b4666d0f71917cc430e1109ef52d85d29416d73",
-        "revCount": 34,
+        "rev": "b58ef7b193a82a331e6d2c485e99508f1ffb5a3b",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Graphs-rb.git"
       },
@@ -1321,11 +1321,11 @@
         "utils": "utils_48"
       },
       "locked": {
-        "lastModified": 1794230591,
-        "narHash": "sha256-pRVXvgUFp5I1I5vdVFm89BXc87MCAH9I/Q8WaOeqKC4=",
+        "lastModified": 1796054882,
+        "narHash": "sha256-nTuTqSkR03Jh58x1S+GTFRuQkUYO+FKdJywqz8bAums=",
         "ref": "ruby",
-        "rev": "87e23c31d4401b0563180e9f8c60a918b3161978",
-        "revCount": 3925,
+        "rev": "5e171397c09342f1c8aaf5dc405b65fee1ec0e60",
+        "revCount": 3926,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/gtk-demos-and-examples.git"
       },
@@ -1343,11 +1343,11 @@
         "utils": "utils_49"
       },
       "locked": {
-        "lastModified": 1794230620,
-        "narHash": "sha256-JeEp4xnObiHa5G401/ZxsCuincgcOyBiobXiAWDk5S0=",
+        "lastModified": 1796054913,
+        "narHash": "sha256-r7V7FN0cy4obfOCI29laKOsh3BWy5EBejemJjRFAmsE=",
         "ref": "ruby",
-        "rev": "fdf8d82f0c3efadfaa978600d621da3e7f797431",
-        "revCount": 34,
+        "rev": "784eeb826517bd46210e3e28f88527823baeed71",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Hieroglyphic-rb.git"
       },
@@ -1365,11 +1365,11 @@
         "utils": "utils_50"
       },
       "locked": {
-        "lastModified": 1794230647,
-        "narHash": "sha256-btdsjMMfuNJ7pNO7nkmzO36Z9jj4DEW5aMtrSs+Mf2g=",
+        "lastModified": 1796054940,
+        "narHash": "sha256-JnXVkZRMqqfaAG0M9QsmFQpYGeLTpIrgNfE3gp7MrDU=",
         "ref": "ruby",
-        "rev": "b0e92d357302f23a4af29e596eedb769de84f20d",
-        "revCount": 32,
+        "rev": "f6211e09b66560b57018c8e7afd721ea31fe7098",
+        "revCount": 33,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Impression-rb.git"
       },
@@ -1387,11 +1387,11 @@
         "utils": "utils_51"
       },
       "locked": {
-        "lastModified": 1794835049,
-        "narHash": "sha256-aj6vve5/wf87YQmkviKFVzOOGtmIS2DI3JPBSNWFix0=",
+        "lastModified": 1796054964,
+        "narHash": "sha256-mQ+93aP+kY+KelUIg47LQqahgxIodcR5kmxWOJpvwIc=",
         "ref": "ruby",
-        "rev": "fbad3d92876ff836e9af928bdd3b6418b78cb10d",
-        "revCount": 41,
+        "rev": "724b7759cd555030f5134aef120e149b9ddb2065",
+        "revCount": 42,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Junction-rb.git"
       },
@@ -1409,11 +1409,11 @@
         "utils": "utils_52"
       },
       "locked": {
-        "lastModified": 1794835075,
-        "narHash": "sha256-RqfdvpLkYAKtBHWohcgdXCLTZSMLrFsD/CiBuxRAn98=",
+        "lastModified": 1796054991,
+        "narHash": "sha256-SRr9b8/RmVaU0fHUdURP3uicyNqYNYyvJLJ0X4z7wcw=",
         "ref": "ruby",
-        "rev": "d0abcc9e7be6ae3969ab6d32c4fa20b31ab95d83",
-        "revCount": 33,
+        "rev": "582ec6844d0cc66a4255ec10b94fa4dde49e982b",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/keypunch-rb.git"
       },
@@ -1431,11 +1431,11 @@
         "utils": "utils_53"
       },
       "locked": {
-        "lastModified": 1794230721,
-        "narHash": "sha256-W5b3z1Mte7/TXGLlAKTF1L1laDD8FqUgRnQ9tcMU8w8=",
+        "lastModified": 1796055017,
+        "narHash": "sha256-/CMtcVYA9ze/6eQYMaJBBRKeVQwQMyMxRRgvX3mDNmo=",
         "ref": "ruby",
-        "rev": "dfeaedb7a805a1cfb08b6017d291922f4e356179",
-        "revCount": 33,
+        "rev": "1a271776a86f6a7eb608e546dc6f809f3597f1f9",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/loupe-rb.git"
       },
@@ -1453,11 +1453,11 @@
         "utils": "utils_54"
       },
       "locked": {
-        "lastModified": 1794230748,
-        "narHash": "sha256-DJ35AffE2PV67M3MLUtJIBV2l+IY6IGndvcDQ5VUXvA=",
+        "lastModified": 1796055045,
+        "narHash": "sha256-5GzTugsha4Cq6wnlF3Vkr8dTL/Qj7dd+W0P7QdmWs8w=",
         "ref": "ruby",
-        "rev": "79fa27bd7a2f09bec05d2062bfd14ec9457fe5d1",
-        "revCount": 32,
+        "rev": "2a5cd9b09b5dfb37252118892ecdcc3d3dc05682",
+        "revCount": 33,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Mousai-rb.git"
       },
@@ -1475,11 +1475,11 @@
         "utils": "utils_55"
       },
       "locked": {
-        "lastModified": 1794230773,
-        "narHash": "sha256-tW6mcxSetetxO29ppKWjxDDu9kPSh90hwNnDg286Asw=",
+        "lastModified": 1796055070,
+        "narHash": "sha256-LuaKnjGlioytGuuq6Ef63LH5n6plfmqOog4/jD7XI3g=",
         "ref": "ruby",
-        "rev": "c945e1bf6879fa68791dce9024f778b0ee95861d",
-        "revCount": 31,
+        "rev": "088d05765399b3a3d4905dad52ba858df0bac141",
+        "revCount": 32,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/nautilus-rb.git"
       },
@@ -1491,11 +1491,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795897506,
-        "narHash": "sha256-8omOVUM/+vAkYC4l6/ahB3tEN8S4+nAvGnVrnP8Dw+Q=",
+        "lastModified": 1795959198,
+        "narHash": "sha256-HunDlGCH5bjca3BHwRWYAEysLtHazGhqteeKXWH04Pk=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "9de57ddbd4f8f6001f08020a2db0187e2e499888",
+        "rev": "d9479961b0aad699cf4ab2f6b5b4d8751dabeaea",
         "type": "github"
       },
       "original": {
@@ -1513,11 +1513,11 @@
         "utils": "utils_56"
       },
       "locked": {
-        "lastModified": 1794230799,
-        "narHash": "sha256-Xk42tAcp1sRlc0voNo847J1rgfgU1O8aX+O+81/bylc=",
+        "lastModified": 1796055096,
+        "narHash": "sha256-9sMCg4BFgiAx4aCQDf9z/Od1IuuYSFTo/emG2KyoK5s=",
         "ref": "ruby",
-        "rev": "34a754acca1c309d82ced309f4068f8a6964f64a",
-        "revCount": 39,
+        "rev": "2113c78298d3e34ff76ce5781f7fb72f40868cb5",
+        "revCount": 40,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Paper-Clip-rb.git"
       },
@@ -1535,11 +1535,11 @@
         "utils": "utils_57"
       },
       "locked": {
-        "lastModified": 1794230824,
-        "narHash": "sha256-r/lotOw7l+M82GweP1GloFvz32SS3R9kj8DXppGnQZk=",
+        "lastModified": 1796055122,
+        "narHash": "sha256-O6HQk/tJCYmeT0QS4890xUeZkLS1CCMaS1QNhOkR77g=",
         "ref": "ruby",
-        "rev": "948f72124d8a0f1e91e01cf552bfa839f8dd43d8",
-        "revCount": 32,
+        "rev": "d765cbdfd7fc0fb56a8e945571cd26b2f46b17f6",
+        "revCount": 33,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/papers-rb.git"
       },
@@ -1557,11 +1557,11 @@
         "utils": "utils_58"
       },
       "locked": {
-        "lastModified": 1794230849,
-        "narHash": "sha256-/OI8l97x1A/x+mbLwic5IJqDnhSVc5y3o9/5RgLb4I4=",
+        "lastModified": 1796055149,
+        "narHash": "sha256-LgfPOj2IGUWygi5JpOFoliD+7q6KKHRUI4LF2aqqobA=",
         "ref": "ruby",
-        "rev": "4b84bf1c25f4ce7ca71fc259b1b860ed65826e78",
-        "revCount": 34,
+        "rev": "74f7dbbc2ee071ee90c1f9ab0737659bad8f9bec",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/pika-backup-rb.git"
       },
@@ -1579,11 +1579,11 @@
         "utils": "utils_59"
       },
       "locked": {
-        "lastModified": 1794230875,
-        "narHash": "sha256-c0UCNkH1zbhKWsfK/XdKwTkD/DJIScwRdfabk0RXYIw=",
+        "lastModified": 1796055180,
+        "narHash": "sha256-ddKP4joAQzdyLdWovZjs7gT9yt1scJwmqS1LkTkYfZU=",
         "ref": "ruby",
-        "rev": "9df33746875c85054cc52588b44d50dd4d8892b7",
-        "revCount": 3051,
+        "rev": "9ce6ffa884241d1a992167032acd58a561f5da0f",
+        "revCount": 3052,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/planify-rb.git"
       },
@@ -1601,11 +1601,11 @@
         "utils": "utils_60"
       },
       "locked": {
-        "lastModified": 1794230900,
-        "narHash": "sha256-Z+f7Rm/auXEmupU/VBSaY1pbxLal0Win4xSP/s78EQE=",
+        "lastModified": 1796055207,
+        "narHash": "sha256-BXQramGsgunG/238GJsl924wqRtJ5fA6U5DWPWVDok4=",
         "ref": "ruby",
-        "rev": "40a6b345550456d7aa0d71b18f74692aff1f4a49",
-        "revCount": 32,
+        "rev": "4eec5ba377e84dc57159bd9e2ffa1573123ca8d2",
+        "revCount": 33,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/polari-rb.git"
       },
@@ -1623,11 +1623,11 @@
         "utils": "utils_61"
       },
       "locked": {
-        "lastModified": 1794835295,
-        "narHash": "sha256-x5xYEKcseT9a8Y4WJ+RuxTQZk72tspE/O4ueQ3Q3S9E=",
+        "lastModified": 1796055233,
+        "narHash": "sha256-O5M8QkOTrJ2TVp0z+EXNnlrE7z0eiVlStSX2f8+e904=",
         "ref": "ruby",
-        "rev": "2130126485e97f168bd0004bab698c7c5287255d",
-        "revCount": 39,
+        "rev": "9010ff79819f5b3f30190ce8e52043aff0fac837",
+        "revCount": 40,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/raider-rb.git"
       },
@@ -1645,11 +1645,11 @@
         "utils": "utils_62"
       },
       "locked": {
-        "lastModified": 1794230951,
-        "narHash": "sha256-TCIj/cX9QiWGh4GvJtBIYXyjYDjL4g/3Tp9NPFwbfB8=",
+        "lastModified": 1796055258,
+        "narHash": "sha256-QgOYQiugh3wpU06dXOJ6Q5jYCxnVxj1p+VQZKzzNCuQ=",
         "ref": "ruby",
-        "rev": "53b11dcad424511937d7d942bef697a617239dd3",
-        "revCount": 31,
+        "rev": "390476f6c67a13db2845498eec7eb425a3af199c",
+        "revCount": 32,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/resources-rb.git"
       },
@@ -1762,11 +1762,11 @@
         "utils": "utils_63"
       },
       "locked": {
-        "lastModified": 1794835344,
-        "narHash": "sha256-LWmI4gotJ9zIJygslXIBjQ5F5aWsUbrdwZiv7Vr7PnU=",
+        "lastModified": 1796055284,
+        "narHash": "sha256-YFyKfIwGDOrnk6pHJK9F4S/W6VnWXu2UJ4bBkyTHonc=",
         "ref": "ruby",
-        "rev": "9b04a5195c1f8c0515d8911fe3da9e40743b657f",
-        "revCount": 45,
+        "rev": "926098ab1283c8a84abdf27357b85748bfa44878",
+        "revCount": 46,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/sessions-rb.git"
       },
@@ -1784,11 +1784,11 @@
         "utils": "utils_64"
       },
       "locked": {
-        "lastModified": 1794231002,
-        "narHash": "sha256-FxsQ4C7qB8h8Rm0C8zsc8vh06imy1myWC7AkVyS0X68=",
+        "lastModified": 1796055310,
+        "narHash": "sha256-n2Xj4QnZH4bgiFwRMc44Q8iagYkkz0wkvL9TNZGYmz0=",
         "ref": "ruby",
-        "rev": "422a9be155597073d7604378ee943824ba087f14",
-        "revCount": 34,
+        "rev": "2d81c8e83d45a86b9a64a1025cf712a434a9760d",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/share-preview-rb.git"
       },
@@ -1806,11 +1806,11 @@
         "utils": "utils_65"
       },
       "locked": {
-        "lastModified": 1794231028,
-        "narHash": "sha256-CKTiXOtCUovzTonGDORjhuOfTlUWokK7iSgivIwOClw=",
+        "lastModified": 1796055336,
+        "narHash": "sha256-P7281/VYBzo5bKlhMjKqQg8SpGqlyzGwJ0C8JHOlIx8=",
         "ref": "ruby",
-        "rev": "6e657ad6c1344dee03cada2e9b0a4a8f06f290b9",
-        "revCount": 36,
+        "rev": "fa29379a50eca994c7434aa75ce6b7424ffde836",
+        "revCount": 37,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/showtime-rb.git"
       },
@@ -1828,11 +1828,11 @@
         "utils": "utils_66"
       },
       "locked": {
-        "lastModified": 1794835419,
-        "narHash": "sha256-AAmTsOYvdzuhNx5t8dVaDnzlU2olQe+dlRL8x0Q+CMM=",
+        "lastModified": 1796055364,
+        "narHash": "sha256-6I5vdJfAPU+DHU1P1xV0aU834KlCcg4SaEDbI9q2Whg=",
         "ref": "ruby",
-        "rev": "0117bcee08a265a8741b7dbefbfa3a4a56e7a5c9",
-        "revCount": 37,
+        "rev": "139bed6afcaa2c4fb0ed077b4517900777c4521f",
+        "revCount": 38,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/simple-scan-rb.git"
       },
@@ -1850,11 +1850,11 @@
         "utils": "utils_67"
       },
       "locked": {
-        "lastModified": 1795447260,
-        "narHash": "sha256-7Sa0Iv8PG+Hiy7oKlkVGhpbZc43dFzYnY1j0bW/uzUc=",
+        "lastModified": 1796055392,
+        "narHash": "sha256-EoCDAN9nsBPJBP/TtJAlWvC/M089zaRLxVJCGVpJ9fk=",
         "ref": "ruby",
-        "rev": "78f1d8f0a8733ce517886a0724bfcfd00d4560cd",
-        "revCount": 35,
+        "rev": "cfe9f90756630b92cff90a99f3e69a3b1af7d686",
+        "revCount": 36,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/snapshot-rb.git"
       },
@@ -1872,11 +1872,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794231106,
-        "narHash": "sha256-8fhYz6Y0zC2aWGJqLZtB07hvGK5Pbe0fiIxDOs1uzrg=",
+        "lastModified": 1796055415,
+        "narHash": "sha256-qzXfEfHRUZbIQCi7Rj3Fer4jkKeD7igYDv+QHUhsng8=",
         "ref": "ruby",
-        "rev": "8f4efe644b733d7c9b877e348a1ba3bad568b62b",
-        "revCount": 33,
+        "rev": "6d6971589ae1ee849f1df3cc5b6e0e1ba6a7b8bd",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Solanum-rb.git"
       },
@@ -1894,11 +1894,11 @@
         "utils": "utils_68"
       },
       "locked": {
-        "lastModified": 1795447305,
-        "narHash": "sha256-mz9PCVAomQ8gm7LHpTr8A44FjLipv5kwDuLZRjFkw4g=",
+        "lastModified": 1796055441,
+        "narHash": "sha256-EwwLBvYOwOAli54tDDspLovzzOwz147WcZetEazKY0g=",
         "ref": "ruby",
-        "rev": "ff8658f77d923a253b319c7b58d8a3d70f455f19",
-        "revCount": 32,
+        "rev": "02c08272f39ca4f1e7eaf4db1a97c70663e0287e",
+        "revCount": 33,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Sudoku-rb.git"
       },
@@ -1916,11 +1916,11 @@
         "utils": "utils_69"
       },
       "locked": {
-        "lastModified": 1794231157,
-        "narHash": "sha256-UpzaAOn7n3ida7eRbHLhsDsiIuXZkwFGL3UkS8CT2O4=",
+        "lastModified": 1796055468,
+        "narHash": "sha256-Ww+QtGObxVrDM71xOsjppkzrOzwAB+KGEnDGZCSP+Vg=",
         "ref": "ruby",
-        "rev": "6556975f2bebe35450108755f777907d027063bd",
-        "revCount": 36,
+        "rev": "95f678b14bd1b9500a50494b8992694ecb879554",
+        "revCount": 37,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Switcheroo-rb.git"
       },
@@ -3258,11 +3258,11 @@
         "utils": "utils_70"
       },
       "locked": {
-        "lastModified": 1794231184,
-        "narHash": "sha256-NdduJlevjXLOVb2BeVaOT/zLCF5eUPo0vZbEOw+7+FI=",
+        "lastModified": 1796055494,
+        "narHash": "sha256-rKCdf8ITkVF4Ss11VjMZHgGGI46AcF1qjX3M9ewJPEQ=",
         "ref": "ruby",
-        "rev": "b687a953ff564fa191354218bdc0884700112615",
-        "revCount": 37,
+        "rev": "d5150325114fc5b9be16b9e753b4c8de7ab38355",
+        "revCount": 38,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/tally-rb.git"
       },
@@ -3280,11 +3280,11 @@
         "utils": "utils_71"
       },
       "locked": {
-        "lastModified": 1794231208,
-        "narHash": "sha256-rw758EQROzIV7wBvTJxwnPe/BE8/e7yqFPr+oYYlOuk=",
+        "lastModified": 1796055520,
+        "narHash": "sha256-6W0Q/Q2GkUlkcONHp92sBaImzlQe0aB/wmYtz1octTM=",
         "ref": "ruby",
-        "rev": "46acb362fa90695c6b80bb8eead87729896b4b40",
-        "revCount": 35,
+        "rev": "4da5b6ebd2f492b43d09daf0d1b351444305779d",
+        "revCount": 36,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Tangram-rb.git"
       },
@@ -3302,11 +3302,11 @@
         "utils": "utils_72"
       },
       "locked": {
-        "lastModified": 1794231234,
-        "narHash": "sha256-2o/PYEYZmf6aeku15SD9YFsy96rggxe/KCrPNJw21uk=",
+        "lastModified": 1796055547,
+        "narHash": "sha256-H5b4I9qmPaXdUJXoQJaCJ+2lUb/oAJaAUdUd5l2+1Qc=",
         "ref": "ruby",
-        "rev": "fef83cd5631198b9ef6ea606a44586940d7407b8",
-        "revCount": 32,
+        "rev": "6d23ae61af661bc904fb5d30cb56822099a519ab",
+        "revCount": 33,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/textpieces-rb.git"
       },
@@ -3324,11 +3324,11 @@
         "utils": "utils_73"
       },
       "locked": {
-        "lastModified": 1794231260,
-        "narHash": "sha256-AI1Frxs6p1Sn/x3aP1CTUP4UhSpVS3LZ7PYXp868S/w=",
+        "lastModified": 1796055573,
+        "narHash": "sha256-19a/yVZWdMeeTXIboqUwB22nlcOjc0/S3Hi9kUEyDFs=",
         "ref": "ruby",
-        "rev": "6f5dc273904bd9b7b7300df3238bf107e2412beb",
-        "revCount": 36,
+        "rev": "ebd98a94c3d27133de85bcadf51a731925a9a7c1",
+        "revCount": 37,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Tuba-rb.git"
       },
@@ -4786,11 +4786,11 @@
         "utils": "utils_74"
       },
       "locked": {
-        "lastModified": 1794231286,
-        "narHash": "sha256-u/ksgiJ9En5me/3IxDklr/pgqFjyCyEjrwA4YM/LK+U=",
+        "lastModified": 1796055599,
+        "narHash": "sha256-Kj3XporBzcNM+Jk07whF8FTBaocKagrqJHCYiTlXfYU=",
         "ref": "ruby",
-        "rev": "6a6b8be298fd77bfbd21d74e041e233fc415588d",
-        "revCount": 34,
+        "rev": "64585ca1f80ff3ab5ccbc4ec7971f93d38246db1",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/valuta-rb.git"
       },
@@ -4808,11 +4808,11 @@
         "utils": "utils_75"
       },
       "locked": {
-        "lastModified": 1795447470,
-        "narHash": "sha256-McCyfuw3ZUY7WPyjdQLxqW5wLyNVSCJN24DoGWG8dPk=",
+        "lastModified": 1796055626,
+        "narHash": "sha256-BWLgasYpiDw9D2f1isTyouPdafcA/dwEzNLWXsShh6Y=",
         "ref": "ruby",
-        "rev": "b773513e43fa5f12da7e76051501f01a126c06bf",
-        "revCount": 34,
+        "rev": "28c7f62114bd8f53a13cc27c033406512bd9abdd",
+        "revCount": 35,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/webfont-kit-generator-rb.git"
       },
@@ -4830,11 +4830,11 @@
         "utils": "utils_76"
       },
       "locked": {
-        "lastModified": 1794231336,
-        "narHash": "sha256-6X4YeEG/2gMR6A5QljPW1mf9yqnGjz4DilaaZeVhJ3c=",
+        "lastModified": 1796055652,
+        "narHash": "sha256-CTuPYz06+K2xU9oPvsNLH0ynaBh+TRDQbGsmasJnP4o=",
         "ref": "ruby",
-        "rev": "7179d6dd2f0158728921cbb307d0976601ed5f96",
-        "revCount": 30,
+        "rev": "136ccc5de1716f7d3c1b1d333e8969100f4b01f6",
+        "revCount": 31,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Wike-rb.git"
       },
@@ -4852,11 +4852,11 @@
         "utils": "utils_77"
       },
       "locked": {
-        "lastModified": 1795447518,
-        "narHash": "sha256-zLP66768OUA7n5NUIqvce/lKjwvCF3vqjuN5Ygwa1Fc=",
+        "lastModified": 1796055678,
+        "narHash": "sha256-CfLiCejYxqlD764h8Sy6QX07VUhCGKDQx97ne0ZxP0E=",
         "ref": "ruby",
-        "rev": "d2972baa00ea170d41a66c66e694aeee1f45a387",
-        "revCount": 43,
+        "rev": "1986f0d3feaaef53799a54ff0000d2954b6a0432",
+        "revCount": 44,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Wordbook-rb.git"
       },
@@ -4873,11 +4873,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794231415,
-        "narHash": "sha256-EdZ/3t8moki08nhdelqO8za6ll5y9kiDJKZ0DhivlRo=",
+        "lastModified": 1796055732,
+        "narHash": "sha256-M+5II8+aBAEDM6M2rFvWiVIRhbT7ogiPk8832W7IAO8=",
         "ref": "ruby",
-        "rev": "54c2ef5060daea07113de9622adcc204a7d0abd5",
-        "revCount": 1001,
+        "rev": "5e52d1d8e14b7bf0ae2f6b33a4180e80dc53b99c",
+        "revCount": 1002,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/workbench.git"
       },
@@ -4895,11 +4895,11 @@
         "utils": "utils_78"
       },
       "locked": {
-        "lastModified": 1794231392,
-        "narHash": "sha256-ZV/9rBbDiEJ+VsxIx+QvkWNFjUArvuy1oSSZIwsGqsM=",
+        "lastModified": 1796055708,
+        "narHash": "sha256-LvtpwH6AA/WhpllkXIA4wE87KigFeq8QolZWFZvKFRs=",
         "ref": "ruby",
-        "rev": "41cb5f87f5ca23fbfdf4b6eb7368f642ef214dca",
-        "revCount": 547,
+        "rev": "10f745bd07fbcfd5398f532af7bb50e0d80afc0f",
+        "revCount": 548,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/workbench-demos.git"
       },
@@ -4917,11 +4917,11 @@
         "utils": "utils_79"
       },
       "locked": {
-        "lastModified": 1794231443,
-        "narHash": "sha256-kIqBStqZySx2j1AsuXxd3MI8LAT1NkG7QpEbWkABZeg=",
+        "lastModified": 1796055761,
+        "narHash": "sha256-iJQlWpcMYapBgG1fxw+rJtVwXZE8/3K20NlAOkodRtA=",
         "ref": "ruby",
-        "rev": "9783fa0ffc4c4ae198ee451ced566584c47cd16d",
-        "revCount": 36,
+        "rev": "38f4f7506a03c89e6aeb905610dcfda6758ee60e",
+        "revCount": 37,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/Workbench-rb.git"
       },
@@ -4939,11 +4939,11 @@
         "utils": "utils_80"
       },
       "locked": {
-        "lastModified": 1794231495,
-        "narHash": "sha256-9/c5yuuzd8lfeH3v/9KNoIQZAqZP8QH4gl8WhkuPqZ8=",
+        "lastModified": 1796055814,
+        "narHash": "sha256-lVwKtHso+ra/pXO9bmycCFgwSQFb5wTFFpdKQ85MCS8=",
         "ref": "ruby",
-        "rev": "370a5aadd30fe6885d7d8d92b6e4f432dff0f39d",
-        "revCount": 33,
+        "rev": "44028cd21627efc3155c1a018d933a7e5d8217aa",
+        "revCount": 34,
         "type": "git",
         "url": "https://github.com/ruby-gtk-project/yelp-rb.git"
       },
